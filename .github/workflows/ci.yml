@@ -1,0 +1,10 @@
+name: sh-4srue2f38b
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# 8fqn-50b0
+# qdmwrd
